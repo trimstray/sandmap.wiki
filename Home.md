@@ -49,6 +49,8 @@ cli(main)> list
 
 This option show information about the module. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile.
 
+The parameter of this option is the name of the module.
+
 ```bash
 cli(main)> show host_discovery
 
@@ -66,4 +68,34 @@ cli(main)> show host_discovery
   8    icmp_ping-1                              -PE 
   9    icmp_ping-2                              -PP 
   10   icmp_ping-3                              -PM
+```
+
+### config
+
+The config parameter displays information about session configuration variables. With their help, we can define the purpose or objectives of the scan, enable the transmission of traffic through the TOR network, set the type of output and specify additional parameters.
+
+This option can be called without parameters and specify the name of the session variable.
+
+```bash
+cli(main)> config
+
+  Description: Destination
+    Examples: '127.0.0.1,example.com'
+    { "dest":"127.0.0.1" }
+
+  Description: Nmap Parameters
+    Examples: '--script ssl-ccs-injection -p 443'
+    { "params":"" }
+
+  Description: Report type
+    Examples: 'nmap|xml|grep'
+    { "report":"" }
+
+  Description: Pass through TOR
+    Examples: 'true|false'
+    { "tor":"" }
+
+  Description: Terminal type
+    Examples: 'internal|external'
+    { "terminal":"internal" }
 ```
