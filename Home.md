@@ -74,7 +74,7 @@ cli(main)> show host_discovery
 
 The config parameter displays information about session configuration variables. With their help, we can define the purpose or objectives of the scan, enable the transmission of traffic through the TOR network, set the type of output and specify additional parameters.
 
-This option can be called without parameters and specify the name of the session variable.
+This option can be called without parameters and specify the name of the session variable. The initial values of variables are specified in the file `etc/main.cfg`.
 
 ```bash
 cli(main)> config
@@ -98,4 +98,19 @@ cli(main)> config
   Description: Terminal type
     Examples: 'internal|external'
     { "terminal":"internal" }
+```
+
+### set
+
+By `config` We display the values of session variables and use the `set` command to specify their new values.
+
+The parameters of this command are the name of the variable and the new value. Specifying an empty value resets the value of the variable.
+
+```bash
+cli(main)> set dest 192.168.252.1
+cli(main)> config dest
+
+  Description: Destination
+    Examples: '127.0.0.1,example.com'
+    { "dest":"192.168.252.1" }
 ```
