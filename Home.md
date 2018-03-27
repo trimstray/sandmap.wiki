@@ -47,9 +47,9 @@ cli(main)> list
 
 ### show
 
-This option show information about the module. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile.
+This option show information about the module. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile. In addition, this command allows you to display information about a specific profile.
 
-The parameter of this option is the name of the module.
+The parameter of this option is the name of the module and name of the profile.
 
 ```bash
 cli(main)> show host_discovery
@@ -68,6 +68,19 @@ cli(main)> show host_discovery
   8    icmp_ping-1                              -PE 
   9    icmp_ping-2                              -PP 
   10   icmp_ping-3                              -PM
+
+cli(main)> show nse_vuln ssl-dh-params
+
+  ID   Alias                                    Nmap Parameters
+  --   -----                                    ---------------
+
+  104  ssl-dh-params                            --script ssl-dh-params
+
+  Description:
+
+    Weak ephemeral Diffie-Hellman parameter detection for SSL/TLS services.
+    
+    https://nmap.org/nsedoc/scripts/ssl-dh-params.html
 ```
 
 ### config
