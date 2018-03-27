@@ -159,3 +159,32 @@ stdout: pushd flushed
 cli(main)> pushd show
 stdout: pushd empty
 ```
+
+### reload
+
+This option allows you to **reload the configuration and modules**.
+
+The parameters of this command are `config` or` modules`.
+
+```bash
+cli(main)> config terminal
+
+  Description: Terminal type
+    Examples: 'internal|external'
+    { "terminal":"internal" }
+
+cli(main)> set terminal external
+cli(main)> config terminal
+
+  Description: Terminal type
+    Examples: 'internal|external'
+    { "terminal":"external" }
+
+cli(main)> reload config
+stdout: config reloaded
+cli(main)> config terminal
+
+  Description: Terminal type
+    Examples: 'internal|external'
+    { "terminal":"internal" }
+```
