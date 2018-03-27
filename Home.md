@@ -17,7 +17,7 @@ You can [file an issue](https://github.com/trimstray/sandmap/issues) about it an
 
 ## command interpreter (cli)
 
-Sandmap provides simple and intuitive cli that supports the entire reconnaissance process using the built-in Nmap options.
+**Sandmap** provides simple and intuitive cli that supports the entire reconnaissance process using the built-in **Nmap** options.
 
 Cli consists of two levels:
 - `cli(main)>` - the main level by means of which we can set and display session parameters, display information about modules, obtain a list of profiles in a given module, enable a given module and manipulate a temporary command stack.
@@ -25,7 +25,7 @@ Cli consists of two levels:
 
 ### list
 
-This parameter displays all available modules along with the number of profiles and a short description.
+This parameter displays all available modules along with the **number of profiles** and a **short description**.
 
 ```bash
 cli(main)> list
@@ -47,7 +47,7 @@ cli(main)> list
 
 ### show
 
-This option show information about the module. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile. In addition, this command allows you to display information about a specific profile.
+This option show **information about the module** or **module profile**. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile. In addition, this command allows you to display information about a specific profile.
 
 The parameter of this option is the name of the module and name of the profile.
 
@@ -85,7 +85,7 @@ cli(main)> show nse_vuln ssl-dh-params
 
 ### config
 
-The config parameter displays information about session configuration variables. With their help, we can define the purpose or objectives of the scan, enable the transmission of traffic through the TOR network, set the type of output and specify additional parameters.
+The config parameter displays **information about session variables**. With their help, We can define the purpose or objectives of the scan, enable the transmission of traffic through the TOR network, set the type of output and specify additional parameters.
 
 This option can be called without parameters and specify the name of the session variable. The initial values of variables are specified in the file `etc/main.cfg`.
 
@@ -115,7 +115,7 @@ cli(main)> config
 
 ### set
 
-By `config` We display the values of session variables and use the `set` command to specify their new values.
+By `config` We display the **values of session variables** and use the `set` command to **specify their new values**.
 
 The parameters of this command are the name of the variable and the new value. Specifying an empty value resets the value of the variable.
 
@@ -130,7 +130,7 @@ cli(main)> config dest
 
 ### pushd
 
-This command provides a local stack for storing multiple commands that can be used with one scan.
+This command provides a **local stack for storing multiple commands** that can be used with one scan.
 
 The parameters of this option are the profile alias or identifier. Additionally, you can display the contents of the stack (`show`), reset its contents (` flush`) or initiate a scan (`init`).
 
