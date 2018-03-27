@@ -22,3 +22,48 @@ Sandmap provides simple and intuitive cli that supports the entire reconnaissanc
 Cli consists of two levels:
 - `cli(main)>` - the main level by means of which we can set and display session parameters, display information about modules, obtain a list of profiles in a given module, enable a given module and manipulate a temporary command stack.
 - `cli(module_name)>` - level of the module that provides many commands available in the main menu. The main differences are the ability to run scan profiles and add them to the temporary stack of commands, as well as displaying the description of each profile.
+
+### list
+
+This parameter displays all available modules along with the number of profiles and a short description.
+
+```bash
+cli(main)> list
+
+    Module                    Profiles     Description
+    ------                    --------     -----------
+
+    host_discovery            11           Nmap Host Discovery module
+    nse_version               23           NSE 'version' category module
+    nse_vuln                  110          NSE 'vuln' category module
+    os_detection              4            Nmap OS Detection module
+    port_scan                 11           Nmap Port Scan types module
+    service_detection         5            Service and Version Detection module
+    zenmap_scan               10           Zenmap module
+
+    All Modules:  7
+    All Profiles: 174
+```
+
+### show
+
+This option show information about the module. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile.
+
+```bash
+cli(main)> show host_discovery
+
+  ID   Alias                                    Nmap Parameters
+  --   -----                                    ---------------
+
+  0    list_scan                                -sL 
+  1    no_port_scan                             -sn 
+  2    no_ping                                  -Pn 
+  3    tcp_syn_ping                             -PS -p 
+  4    tcp_ack_ping                             -PA -p 80 
+  5    udp_ping                                 -PU -p 80 
+  6    sctp_init_ping                           -PY -p 80 
+  7    arp_ping                                 -PR 
+  8    icmp_ping-1                              -PE 
+  9    icmp_ping-2                              -PP 
+  10   icmp_ping-3                              -PM
+```
