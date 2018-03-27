@@ -114,3 +114,35 @@ cli(main)> config dest
     Examples: '127.0.0.1,example.com'
     { "dest":"192.168.252.1" }
 ```
+
+### pushd
+
+This command provides a local stack for storing multiple commands that can be used with one scan.
+
+The parameters of this option are the profile alias or identifier. Additionally, you can display the contents of the stack (`show`), reset its contents (` flush`) or initiate a scan (`init`).
+
+```bash
+cli(zenmap_scan)> pushd ping_scan
+cli(zenmap_scan)> pushd show
+pushd: -sn
+cli(zenmap_scan)> main 
+cli(main)> pushd init
+
+terminal:
+> internal
+
+command:
+> nmap -sn 127.0.0.1
+
+Starting Nmap 7.60 ( https://nmap.org ) at 2018-03-27 07:25 CEST
+Nmap scan report for localhost (127.0.0.1)
+Host is up.
+Nmap done: 1 IP address (1 host up) scanned in 0.00 seconds
+
+Result: pass
+
+cli(main)> pushd flush
+stdout: pushd flushed
+cli(main)> pushd show
+stdout: pushd empty
+```
