@@ -77,8 +77,6 @@ cli(main)> show nse_vuln ssl-dh-params
   104  ssl-dh-params                            --script ssl-dh-params
 
   Description:
-
-    Weak ephemeral Diffie-Hellman parameter detection for SSL/TLS services.
     
     https://nmap.org/nsedoc/scripts/ssl-dh-params.html
 ```
