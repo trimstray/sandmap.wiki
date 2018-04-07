@@ -236,3 +236,25 @@ cli(main)> config terminal
     Examples: 'internal|external'
     { "terminal":"internal" }
 ```
+
+### init
+
+This option is available only from the level of a given module. If you want to use scan with multiple profiles, use the `pushd` mechanism at the same time.
+
+The parameters of this option are the profile alias or identifier.
+
+```bash
+cli(zenmap)> init 4
+
+terminal:
+> internal
+
+command:
+> nmap -sn 127.0.0.1
+Starting Nmap 7.70 ( https://nmap.org ) at 2018-04-07 11:14 CEST
+Nmap scan report for localhost (127.0.0.1)
+Host is up.
+Nmap done: 1 IP address (1 host up) scanned in 0.00 seconds
+
+Result: pass
+```
