@@ -128,6 +128,17 @@ cli(main)> config dest
     { "dest":"192.168.252.1" }
 ```
 
+### use
+
+**Activates** the given module and goes to its space.
+
+The parameters of this option is the module name.
+
+```bash
+cli(main)> use nse_mail
+cli(nse_mail)>
+```
+
 ### pushd
 
 This command provides a **local stack for storing multiple commands** that can be used with one scan.
