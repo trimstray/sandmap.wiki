@@ -33,16 +33,39 @@ cli(main)> list
     Module                    Profiles     Description
     ------                    --------     -----------
 
+    awesome                   1            Awesome Nmap predefined commands module
     host_discovery            11           Nmap Host Discovery module
-    nse_version               23           NSE 'version' category module
-    nse_vuln                  110          NSE 'vuln' category module
+    nse_broadcast             19           NSE Broadcast Module
+    nse_citrix                5            NSE Citrix Service Module
+    nse_databases             31           NSE Databases Service Module
+    nse_dns-dhcp              27           NSE DNS and DHCP Module
+    nse_ftp                   9            NSE FTP Service Module
+    nse_hadoop                7            NSE Hadoop Services Module
+    nse_http-cve              22           NSE HTTP Vulnerability CVE Module
+    nse_http-protocol         50           NSE HTTP Protocol Module
+    nse_http-services         28           NSE HTTP Services Module
+    nse_mail                  15           NSE Mail Services Module
+    nse_oracle                6            NSE Oracle Services Module
+    nse_other-auth            3            NSE Other Auth Module
+    nse_other-discovery       3            NSE Other Discovery Module
+    nse_other-network         38           NSE Other Network Module
+    nse_other-services        54           NSE Other Services Module
+    nse_other-version         1            NSE Other Version Module
+    nse_remote-access         16           NSE Remote Access Module
+    nse_smb                   23           NSE SMB Protocol Module
+    nse_smb-vuln              11           NSE SMB Protocol Vulnerability Module
+    nse_snmp                  12           NSE SNMP Protocol Module
+    nse_socks                 3            NSE SOCKS Module
+    nse_ssl                   16           NSE SSL Protocol Module
+    nse_vuln-scanners         7            NSE Vulnerability Scanners Module
+    nse_whois                 2            NSE Whois Database Module
     os_detection              4            Nmap OS Detection module
     port_scan                 11           Nmap Port Scan types module
     service_detection         5            Service and Version Detection module
-    zenmap_scan               10           Zenmap module
+    zenmap                    10           Zenmap module
 
-    All Modules:  7
-    All Profiles: 174
+    All Modules:  30
+    All Profiles: 450
 ```
 
 ### show
