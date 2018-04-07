@@ -160,6 +160,22 @@ cli(main)> pushd show
 stdout: pushd empty
 ```
 
+### search
+
+Allows you to **search for profiles** in the database.
+
+The parameter of this command is the string of characters in the profile name.
+
+```bash
+cli(main)> search rsa-vuln
+
+  Module          Alias                                    Nmap Parameters
+  ------          -----                                    ---------------
+
+  nse_ssl         rsa-vuln-roca                            --script rsa-vuln-roca
+
+```
+
 ### reload
 
 This option allows you to **reload the configuration and modules**.
