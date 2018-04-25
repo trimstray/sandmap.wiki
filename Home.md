@@ -13,7 +13,7 @@ You can [file an issue](https://github.com/trimstray/sandmap/issues) about it an
 - support **Nmap Scripting Engine** (NSE)
 - **TOR** support (with proxychains)
 - multiple scans at one time
-- at this point: **30** modules with **450** scan profiles
+- at this point: **31** modules with **459** scan profiles
 
 ## command interpreter (cli)
 
