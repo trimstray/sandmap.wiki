@@ -33,13 +33,14 @@ cli(main)> list
     Module                    Profiles     Description
     ------                    --------     -----------
 
-    awesome                   1            Awesome Nmap predefined commands module
-    host_discovery            11           Nmap Host Discovery module
+    awesome                   3            Awesome Nmap predefined commands module
+    host_discovery            12           Nmap Host Discovery module
     nse_broadcast             19           NSE Broadcast Module
     nse_citrix                5            NSE Citrix Service Module
     nse_databases             31           NSE Databases Service Module
     nse_dns-dhcp              27           NSE DNS and DHCP Module
     nse_ftp                   9            NSE FTP Service Module
+    nse_github                6            NSE external scripts
     nse_hadoop                7            NSE Hadoop Services Module
     nse_http-cve              22           NSE HTTP Vulnerability CVE Module
     nse_http-protocol         50           NSE HTTP Protocol Module
@@ -64,8 +65,8 @@ cli(main)> list
     service_detection         5            Service and Version Detection module
     zenmap                    10           Zenmap module
 
-    All Modules:  30
-    All Profiles: 450
+    All Modules:  31
+    All Profiles: 459
 ```
 
 ### show
