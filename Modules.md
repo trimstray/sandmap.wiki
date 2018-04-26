@@ -6,7 +6,27 @@ You can [file an issue](https://github.com/trimstray/sandmap/issues) about it an
 
 ### Modules
 
-Together with sandmap, many modules are provided that support various scanning techniques, including NSE scripts. If you want, you can create your own module by using the following scheme:
+#### Internal modules
+
+Sandmap supports the NSE scripts provided with Nmap. This is transparent for the user. Together with sandmap, many modules are provided that support various scanning techniques, including NSE scripts.
+
+#### External modules
+
+You can also provide external NSE modules that are in the `data/nse_external` directory. From version **v1.1.1** there are **4** NSE scripts available:
+
+```bash
+git submodule
+ 34579f2b0f6110a934c1fc9527e21551a5016528 data/nse_external/michenriksen (heads/master)
+ 441c7a6d6c004356fd20314552d94b1f21ae62f1 data/nse_external/s4n7h0 (heads/master)
+ 391d88e547af1ee223bf4e5a865dfe012c7f859f data/nse_external/vulners (v1.2-release)
+ a7938fb82952dc1bdda7757fdc0fc06c314d6543 data/nse_external/vulscan (heads/master)
+```
+
+> In order to download them when cloning the repository, add the `--recursive` parameter to git command.
+
+#### Build own modules
+
+If you want to create your own module use the following scheme:
 
 ```bash
 #!/usr/bin/env bash
