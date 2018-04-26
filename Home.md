@@ -4,7 +4,7 @@ You can [file an issue](https://github.com/trimstray/sandmap/issues) about it an
 
 ---
 
-**[Sandmap](https://github.com/trimstray/sandmap)** is a tool supporting network and system reconnaissance using the massive **Nmap engine**. It provides a user-friendly interface, automates and speeds up scanning and allows you to easily use many advanced scanning techniques.
+**[Sandmap](https://github.com/trimstray/sandmap)** is a tool supporting network and system reconnaissance using the massive **Nmap engine**. It provides a user-friendly interface, automates and speeds up scanning and allows You to easily use many advanced scanning techniques.
 
 ### Key Features
 
@@ -27,7 +27,7 @@ Cli consists of two levels:
 
 A standard command displaying help.
 
-If you are in the space of the module, You can display its help using this command. If you provide an argument that is the name of the NSE module, its help will be displayed (using `nmap --script-help = <nse_module_name>`).
+If You are in the space of the module, You can display its help using this command. If You provide an argument that is the name of the NSE module, its help will be displayed (using `nmap --script-help = <nse_module_name>`).
 
 ```bash
 cli(main)> help
@@ -122,7 +122,7 @@ cli(main)> list
 
 ### show
 
-This option show **information about the module** or **module profile**. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile. In addition, this command allows you to display information about a specific profile.
+This option show **information about the module** or **module profile**. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile. In addition, this command allows You to display information about a specific profile.
 
 The parameter of this option is the name of the module and name of the profile.
 
@@ -216,7 +216,7 @@ cli(nse_mail)>
 
 This command provides a **local stack for storing multiple commands** that can be used with one scan.
 
-The parameters of this option are the profile alias or identifier. Additionally, you can display the contents of the stack (`show`), reset its contents (` flush`) or initiate a scan (`init`).
+The parameters of this option are the profile alias or identifier. Additionally, You can display the contents of the stack (`show`), reset its contents (` flush`) or initiate a scan (`init`).
 
 ```bash
 cli(zenmap_scan)> pushd ping_scan
@@ -246,7 +246,7 @@ stdout: pushd empty
 
 ### search
 
-Allows you to **search for profiles** in the database.
+Allows You to **search for profiles** in the database.
 
 The parameter of this command is the string of characters in the profile name.
 
@@ -262,7 +262,7 @@ cli(main)> search rsa-vuln
 
 ### reload
 
-This option allows you to **reload the configuration and modules**.
+This option allows You to **reload the configuration and modules**.
 
 The parameters of this command are `config` or` modules`.
 
@@ -291,7 +291,7 @@ cli(main)> config terminal
 
 ### init
 
-This option is available only from the level of a given module. If you want to use scan with multiple profiles, use the `pushd` mechanism at the same time.
+This option is available only from the level of a given module. If You want to use scan with multiple profiles, use the `pushd` mechanism at the same time.
 
 The parameters of this option are the profile alias or identifier.
 
