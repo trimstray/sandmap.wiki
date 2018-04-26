@@ -23,6 +23,57 @@ Cli consists of two levels:
 - `cli(main)>` - the main level by means of which we can set and display session parameters, display information about modules, obtain a list of profiles in a given module, enable a given module and manipulate a temporary command stack.
 - `cli(module_name)>` - level of the module that provides many commands available in the main menu. The main differences are the ability to run scan profiles and add them to the temporary stack of commands, as well as displaying the description of each profile.
 
+### help
+
+A standard command displaying help.
+
+If you are in the space of the module, You can display its help using this command. If you provide an argument that is the name of the NSE module, its help will be displayed (using `nmap --script-help = <nse_module_name>`).
+
+```bash
+cli(main)> help
+
+  Main Commands
+  -------------
+
+    help    <module>                show cli help or module help
+    list                            show available modules
+    show    <module [key]>          show info about modules and profiles
+    config  <key>|<module [key]>    show global or module configuration
+    set     <key>|<module [key]>    set global or module variable value
+    use     <module>                use module (changed env)
+    pushd   init|show|flush         command line commands stack
+    search  <key>                   search key in all commands
+
+    reload  <modules|config>        reload all modules cache or configuration
+    banner                          show banner
+
+    nmap    <nmap_params>           clear nmap command
+
+    Options:
+
+      <module>                      module name
+      <key>                         key value
+
+  Module Commands
+  ---------------
+
+    help    <module>                display module or NSE help
+    show    <key>                   display module or profile info
+    config  <key>                   show module configuration
+    set     <key>                   set module variable value
+    use     <module>                reuse module (changed env)
+    pushd   <key>|init|show|flush   command line commands stack (experimental)
+    search  <key>                   search key in all commands
+
+  Examples
+  --------
+
+    show sample                     show 'sample' module info
+    config terminal                 show 'terminal' key value
+    use sample                      use 'sample' module
+    search http                     search 'http' in all commands
+```
+
 ### list
 
 This parameter displays all available modules along with the **number of profiles** and a **short description**.
@@ -39,8 +90,8 @@ cli(main)> list
     nse_citrix                5            NSE Citrix Service Module
     nse_databases             31           NSE Databases Service Module
     nse_dns-dhcp              27           NSE DNS and DHCP Module
+    nse_external              6            NSE External scripts (eg. from github)
     nse_ftp                   9            NSE FTP Service Module
-    nse_github                6            NSE external scripts
     nse_hadoop                7            NSE Hadoop Services Module
     nse_http-cve              22           NSE HTTP Vulnerability CVE Module
     nse_http-protocol         50           NSE HTTP Protocol Module
