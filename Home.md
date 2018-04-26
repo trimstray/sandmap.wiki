@@ -19,7 +19,7 @@ You can [file an issue](https://github.com/trimstray/sandmap/issues) about it an
 
 **Sandmap** provides simple and intuitive cli that supports the entire reconnaissance process using the built-in **Nmap** options.
 
-Cli consists of two levels:
+Command line consists of two levels:
 - `cli(main)>` - the main level by means of which we can set and display session parameters, display information about modules, obtain a list of profiles in a given module, enable a given module and manipulate a temporary command stack.
 - `cli(module_name)>` - level of the module that provides many commands available in the main menu. The main differences are the ability to run scan profiles and add them to the temporary stack of commands, as well as displaying the description of each profile.
 
