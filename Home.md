@@ -1,10 +1,10 @@
 ### Welcome to the Sandmap wiki! 
 
-You can [file an issue](https://github.com/trimstray/sandmap/issues) about it and ask that it be added.
+you can [file an issue](https://github.com/trimstray/sandmap/issues) about it and ask that it be added.
 
 ---
 
-**[Sandmap](https://github.com/trimstray/sandmap)** is a tool supporting network and system reconnaissance using the massive **Nmap engine**. It provides a user-friendly interface, automates and speeds up scanning and allows You to easily use many advanced scanning techniques.
+**[Sandmap](https://github.com/trimstray/sandmap)** is a tool supporting network and system reconnaissance using the massive **Nmap engine**. It provides a user-friendly interface, automates and speeds up scanning and allows you to easily use many advanced scanning techniques.
 
 ### Key Features
 
@@ -27,7 +27,7 @@ Command line consists of two levels:
 
 A standard command displaying help.
 
-If You are in the space of the module, You can display its help using this command. If You provide an argument that is the name of the NSE module, its help will be displayed (using `nmap --script-help = <nse_module_name>`).
+If you are in the space of the module, you can display its help using this command. If you provide an argument that is the name of the NSE module, its help will be displayed (using `nmap --script-help = <nse_module_name>`).
 
 ```bash
 cli(main)> help
@@ -122,7 +122,7 @@ cli(main)> list
 
 ### show
 
-This option show **information about the module** or **module profile**. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile. In addition, this command allows You to display information about a specific profile.
+This option show **information about the module** or **module profile**. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile. In addition, this command allows you to display information about a specific profile.
 
 The parameter of this option is the name of the module and name of the profile.
 
@@ -216,7 +216,7 @@ cli(nse_mail)>
 
 This command provides a **local stack for storing multiple commands** that can be used with one scan.
 
-The parameters of this option are the profile alias or identifier. Additionally, You can display the contents of the stack (`show`), reset its contents (` flush`) or initiate a scan (`init`).
+The parameters of this option are the profile alias or identifier. Additionally, you can display the contents of the stack (`show`), reset its contents (` flush`) or initiate a scan (`init`).
 
 ```bash
 cli(zenmap_scan)> pushd ping_scan
@@ -246,7 +246,7 @@ stdout: pushd empty
 
 ### search
 
-Allows You to **search for profiles** in the database.
+Allows you to **search for profiles** in the database.
 
 The parameter of this command is the string of characters in the profile name.
 
@@ -262,7 +262,7 @@ cli(main)> search rsa-vuln
 
 ### reload
 
-This option allows You to **reload the configuration and modules**.
+This option allows you to **reload the configuration and modules**.
 
 The parameters of this command are `config` or` modules`.
 
@@ -291,7 +291,7 @@ cli(main)> config terminal
 
 ### init
 
-This option is available only from the level of a given module. If You want to use scan with multiple profiles, use the `pushd` mechanism at the same time.
+This option is available only from the level of a given module. If you want to use scan with multiple profiles, use the `pushd` mechanism at the same time.
 
 The parameters of this option are the profile alias or identifier.
 
@@ -307,6 +307,60 @@ Starting Nmap 7.70 ( https://nmap.org ) at 2018-04-07 11:14 CEST
 Nmap scan report for localhost (127.0.0.1)
 Host is up.
 Nmap done: 1 IP address (1 host up) scanned in 0.00 seconds
+
+Result: pass
+```
+
+In addition (since version **v1.2.0**), the `--args` parameters accepts the arguments of the script (only for NSE).
+
+```bash
+cli(nse_broadcast)> show 13
+
+    ID   Alias                               Nmap Parameters
+    --   -----                               ---------------
+
+    13   broadcast-ping                      --script=broadcast-ping
+
+  Script arguments:
+
+    broadcast-ping.timeout = '3s'
+    broadcast-ping.num_probes = '1'
+    broadcast-ping.interface = ''
+
+  Description:
+
+    https://nmap.org/nsedoc/scripts/broadcast-ping.html
+
+cli(nse_broadcast)> init 13 --args
+broadcast-ping.timeout: 1s
+broadcast-ping.num_probes: 5
+broadcast-ping.interface: 
+
+terminal:
+> internal
+
+command:
+> nmap --script=broadcast-ping --script-args broadcast-ping.timeout=1s,broadcast-ping.num_probes=5 127.0.0.1
+
+Starting Nmap 7.70 ( https://nmap.org ) at 2018-05-19 14:13 CEST
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000010s latency).
+Not shown: 988 closed ports
+PORT     STATE SERVICE
+53/tcp   open  domain
+5432/tcp open  postgresql
+5900/tcp open  vnc
+5901/tcp open  vnc-1
+8000/tcp open  http-alt
+8001/tcp open  vcom-tunnel
+8002/tcp open  teradataordbms
+9000/tcp open  cslistener
+9001/tcp open  tor-orport
+9002/tcp open  dynamid
+9003/tcp open  unknown
+9900/tcp open  iua
+
+Nmap done: 1 IP address (1 host up) scanned in 2.53 seconds
 
 Result: pass
 ```
