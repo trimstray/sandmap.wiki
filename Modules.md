@@ -4,8 +4,6 @@ You can [file an issue](https://github.com/trimstray/sandmap/issues) about it an
 
 ---
 
-## Modules
-
 ### Internal modules
 
 Sandmap supports the NSE scripts provided with Nmap. This is transparent for the user. Together with sandmap, many modules are provided that support various scanning techniques, including NSE scripts.
