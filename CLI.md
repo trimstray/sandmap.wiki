@@ -4,7 +4,7 @@ You can [file an issue](https://github.com/trimstray/sandmap/issues) about it an
 
 ---
 
-## command interpreter (cli)
+## Command interpreter (cli)
 
 **Sandmap** provides simple and intuitive cli that supports the entire reconnaissance process using the built-in **Nmap** options.
 
