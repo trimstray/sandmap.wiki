@@ -1,4 +1,10 @@
-# Command interpreter (cli)
+### Welcome to the Sandmap wiki! 
+
+You can [file an issue](https://github.com/trimstray/sandmap/issues) about it and ask that it be added.
+
+---
+
+## command interpreter (cli)
 
 **Sandmap** provides simple and intuitive cli that supports the entire reconnaissance process using the built-in **Nmap** options.
 
@@ -6,7 +12,7 @@ Command line consists of two levels:
 - `cli(main)>` - the main level by means of which we can set and display session parameters, display information about modules, obtain a list of profiles in a given module, enable a given module and manipulate a temporary command stack.
 - `cli(module_name)>` - level of the module that provides many commands available in the main menu. The main differences are the ability to run scan profiles and add them to the temporary stack of commands, as well as displaying the description of each profile.
 
-## help
+### help
 
 A standard command displaying help.
 
@@ -57,7 +63,7 @@ cli(main)> help
     search http                     search 'http' in all commands
 ```
 
-## list
+### list
 
 This parameter displays all available modules along with the **number of profiles** and a **short description**.
 
@@ -103,7 +109,7 @@ cli(main)> list
     All Profiles: 459
 ```
 
-## show
+### show
 
 This option show **information about the module** or **module profile**. These are the identifier and profile alias that we can use to determine the scanning technique and the parameters used by the profile. In addition, this command allows you to display information about a specific profile.
 
@@ -139,7 +145,7 @@ cli(main)> show nse_vuln ssl-dh-params
     https://nmap.org/nsedoc/scripts/ssl-dh-params.html
 ```
 
-## config
+### config
 
 The config parameter displays **information about session variables**. With their help, We can define the purpose or objectives of the scan, enable the transmission of traffic through the TOR network, set the type of output and specify additional parameters.
 
@@ -169,7 +175,7 @@ cli(main)> config
     { "terminal":"internal" }
 ```
 
-## set
+### set
 
 By `config` We display the **values of session variables** and use the `set` command to **specify their new values**.
 
@@ -184,7 +190,7 @@ cli(main)> config dest
     { "dest":"192.168.252.1" }
 ```
 
-## use
+### use
 
 **Activates** the given module and goes to its space.
 
@@ -195,7 +201,7 @@ cli(main)> use nse_mail
 cli(nse_mail)>
 ```
 
-## pushd
+### pushd
 
 This command provides a **local stack for storing multiple commands** that can be used with one scan.
 
@@ -227,7 +233,7 @@ cli(main)> pushd show
 stdout: pushd empty
 ```
 
-## search
+### search
 
 Allows you to **search for profiles** in the database.
 
@@ -243,7 +249,7 @@ cli(main)> search rsa-vuln
 
 ```
 
-## reload
+### reload
 
 This option allows you to **reload the configuration and modules**.
 
@@ -272,7 +278,7 @@ cli(main)> config terminal
     { "terminal":"internal" }
 ```
 
-## init
+### init
 
 This option is available only from the level of a given module. If you want to use scan with multiple profiles, use the `pushd` mechanism at the same time.
 
