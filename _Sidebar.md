@@ -6,5 +6,5 @@
   * [Logging](https://github.com/trimstray/sandmap/wiki/Logging)
   * [Project architecture](https://github.com/trimstray/sandmap/wiki/Project-architecture)
 
-* ### NSE
+* ### Scripts
   * [Nmap Scripting Engine](https://github.com/trimstray/sandmap/wiki/Nmap-Scripting-Engine)
