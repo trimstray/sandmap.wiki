@@ -313,6 +313,8 @@ Result: pass
 
 In addition (since version **v1.2.0**) the `--args` parameters accepts the arguments of the script (only for NSE).
 
+> The default options are only given as information. By pressing the enter key, we assign an empty value to an argument that is not used.
+
 ```bash
 cli(nse_broadcast)> show 13
 
