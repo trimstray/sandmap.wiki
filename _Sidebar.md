@@ -1,6 +1,6 @@
 ## **[Sandmap](https://github.com/trimstray/sandmap/wiki)**
 
-* ### Info
+* ### Main
   * [CLI](https://github.com/trimstray/sandmap/wiki/CLI)
   * [Modules](https://github.com/trimstray/sandmap/wiki/Modules)
   * [Logging](https://github.com/trimstray/sandmap/wiki/Logging)
