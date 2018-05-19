@@ -311,7 +311,7 @@ Nmap done: 1 IP address (1 host up) scanned in 0.00 seconds
 Result: pass
 ```
 
-In addition (since version **v1.2.0**), the `--args` parameters accepts the arguments of the script (only for NSE).
+In addition (since version **v1.2.0**) the `--args` parameters accepts the arguments of the script (only for NSE).
 
 ```bash
 cli(nse_broadcast)> show 13
