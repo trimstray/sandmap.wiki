@@ -10,7 +10,7 @@ You can [file an issue](https://github.com/trimstray/sandmap/issues) about it an
 
 - simple **CLI** with the ability to run pure **Nmap engine**
 - predefined scans included in the **modules**
-- support **Nmap Scripting Engine** (NSE)
+- support **Nmap Scripting Engine** (NSE) with scripts arguments
 - **TOR** support (with proxychains)
 - multiple scans at one time
 - at this point: **31** modules with **459** scan profiles
