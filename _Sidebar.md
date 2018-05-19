@@ -1,4 +1,4 @@
-**[Sandmap](https://github.com/trimstray/sandmap/wiki)**
+## **[Sandmap](https://github.com/trimstray/sandmap/wiki)**
 
 * ### Info
   * [Modules](https://github.com/trimstray/sandmap/wiki/Modules)
