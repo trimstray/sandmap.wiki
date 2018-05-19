@@ -332,17 +332,17 @@ cli(nse_broadcast)> show 13
     https://nmap.org/nsedoc/scripts/broadcast-ping.html
 
 cli(nse_broadcast)> init 13 --args
-broadcast-ping.timeout: 1s
-broadcast-ping.num_probes: 5
-broadcast-ping.interface: 
+broadcast-ping.timeout (3s): 1s
+broadcast-ping.num_probes (1): 5
+broadcast-ping.interface (): 
 
 terminal:
 > internal
 
 command:
-> nmap --script=broadcast-ping --script-args broadcast-ping.timeout=1s,broadcast-ping.num_probes=5 127.0.0.1
+> nmap --script=broadcast-ping --script-args broadcast-ping.timeout="1s",broadcast-ping.num_probes="5" 127.0.0.1
 
-Starting Nmap 7.70 ( https://nmap.org ) at 2018-05-19 14:13 CEST
+Starting Nmap 7.70 ( https://nmap.org ) at 2018-05-19 16:34 CEST
 Nmap scan report for localhost (127.0.0.1)
 Host is up (0.000010s latency).
 Not shown: 988 closed ports
@@ -360,7 +360,7 @@ PORT     STATE SERVICE
 9003/tcp open  unknown
 9900/tcp open  iua
 
-Nmap done: 1 IP address (1 host up) scanned in 2.53 seconds
+Nmap done: 1 IP address (1 host up) scanned in 1.92 seconds
 
 Result: pass
 ```
