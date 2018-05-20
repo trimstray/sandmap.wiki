@@ -132,7 +132,7 @@ cli(main)> show host_discovery
   9    icmp_ping-2                              -PP 
   10   icmp_ping-3                              -PM
 
-cli(main)> show nse_vuln ssl-dh-params
+cli(main)> show nse_ssl ssl-dh-params
 
   ID   Alias                                    Nmap Parameters
   --   -----                                    ---------------
