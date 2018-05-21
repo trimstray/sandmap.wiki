@@ -157,7 +157,7 @@ cli(main)> config
     Examples: '127.0.0.1,example.com'
     { "dest":"127.0.0.1" }
 
-  Description: Nmap Parameters
+  Description: Global parameters
     Examples: '--script ssl-ccs-injection -p 443'
     { "params":"" }
 
