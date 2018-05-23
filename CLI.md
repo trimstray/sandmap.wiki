@@ -154,11 +154,11 @@ This option can be called without parameters and specify the name of the session
 cli(main)> config
 
   Description: Destination
-    Examples: '127.0.0.1,example.com'
+    Examples: '127.0.0.1 example.com'
     { "dest":"127.0.0.1" }
 
   Description: Global parameters
-    Examples: '--script ssl-ccs-injection -p 443'
+    Examples: '-sV -p 443'
     { "params":"" }
 
   Description: Report type
